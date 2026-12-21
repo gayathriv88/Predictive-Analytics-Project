@@ -5,16 +5,16 @@ Build a regression-based forecasting workflow that cleans historical data, engin
 
 ## Contents
 - `Predictive_Analytics_Project_3.ipynb` — complete Google Colab/Jupyter notebook
-- `data/historical_sales.csv` — reproducible synthetic monthly sales dataset (2015–2024), including a few missing values for preprocessing practice
-- `outputs/PROJECT_REPORT_TEMPLATE.md` — report template for documenting findings
-- `requirements.txt` — Python dependencies
+-`historical_sales.csv` — reproducible synthetic monthly sales dataset (2015–2024), including a few missing values for preprocessing practice
+-`PROJECT_REPORT_TEMPLATE.md` — report template for documenting findings
+- `requirements.txt` — Pythn dependencies
 
 ## Run in Google Colab (recommended)
 1. Download and extract this ZIP on your computer.
 2. Open https://colab.research.google.com/
 3. Choose **File → Upload notebook** and upload `Predictive_Analytics_Project_3.ipynb`.
 4. In the notebook, run cells from top to bottom.
-5. When asked to upload data, select `data/historical_sales.csv` from the extracted project folder.
+5. When asked to upload data, select `historical_sales.csv` from the project folder.
 6. Review the evaluation metrics, charts, and forecast. The final notebook cell downloads the output CSV files.
 
 The notebook also has a built-in synthetic-data fallback, so it can run even if you skip uploading the CSV.
