@@ -5,8 +5,8 @@ Build a regression-based forecasting workflow that cleans historical data, engin
 
 ## Contents
 - `Predictive_Analytics_Project_3.ipynb` — complete Google Colab/Jupyter notebook
--`historical_sales.csv` — reproducible synthetic monthly sales dataset (2015–2024), including a few missing values for preprocessing practice
--`PROJECT_REPORT_TEMPLATE.md` — report template for documenting findings
+- `historical_sales.csv` — reproducible synthetic monthly sales dataset (2015–2024), including a few missing values for preprocessing practice
+- `PROJECT_REPORT_TEMPLATE.md` — report template for documenting findings
 - `requirements.txt` — Pythn dependencies
 
 ## Run in Google Colab (recommended)
